@@ -12,7 +12,7 @@ A full-time CS student preparing for DevOps Engineering and Systems Engineering.
 
 ## Skills
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="Skills: Go, Python, TypeScript, Terraform, Kubernetes, Docker, AWS, Azure, GCP and more"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="Skills: Go, Python, C, Bash, SQL, Algorithms, Data Structures, OOP, Systems Design, Concurrent Programming, Docker, Docker Compose, Kubernetes, Helm, Git, GitHub, GitHub Actions, YAML, AWS, Terraform, Linux, Prometheus, Grafana, AgentOps, Agentic Development, GitHub Copilot"></picture>
 
 ## Work
 
